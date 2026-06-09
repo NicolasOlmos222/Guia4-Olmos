@@ -31,6 +31,9 @@ stokear=verificar_stock(cantidad,stock)
 
 if stokear==False:
     print ("no hay stock para vos")
+    dfghjgfhj
+    jyfhyh
+    hjvgh
 else:
     descuentos=input("ingrese descuento")
     preciofinal= subtotal_productos (descuentos,total)
